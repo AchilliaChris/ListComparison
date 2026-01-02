@@ -44,7 +44,7 @@
             Console.WriteLine(listA.Any(listA => listA == 5));
             listA.RemoveAt(listA.Count - 1);
             Console.WriteLine("Swapping the lists with references, and checking the presence of values.");
-            SwapLists(ref listA, ref listB);
+            SwapLists(ref listA, ref listB); // this passes the original references by reference, so the swap affects the original lists.
             Console.Write("List A contains: ");
             foreach (var number in listA)
             {
