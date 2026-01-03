@@ -28,16 +28,14 @@
             {
                 Console.Write(number);
                 Console.Write(", ");
-            }
-            ;
+            } ;
             Console.WriteLine();
             Console.Write("List B contains: ");
             foreach (var number in listB)
             {
                 Console.Write(number);
                 Console.Write(", ");
-            }
-            ;
+            };
             Console.WriteLine();
             Console.WriteLine(listA.Any(listA => listA == 4));
             listA.Add(5);
@@ -50,16 +48,14 @@
             {
                 Console.Write(number);
                 Console.Write(", ");
-            }
-            ;
+            };
             Console.WriteLine();
             Console.Write("List B contains: ");
             foreach (var number in listB)
             {
                 Console.Write(number);
                 Console.Write(", ");
-            }
-            ;
+            };
             Console.WriteLine();
             Console.WriteLine(listA.Any(listA => listA == 4));
             AddValueToList(listA, 5);

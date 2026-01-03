@@ -3,4 +3,5 @@
     <File Path=".gitignore" />
   </Folder>
   <Project Path="ListComparison/ListComparison.csproj" />
+  <Project Path="ListComparisonTests/ListComparisonTests.csproj" Id="b9cd2352-a6e8-459f-aa3a-37ca72644fdf" />
 </Solution>
